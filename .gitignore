@@ -1,0 +1,19 @@
+# Ambiente virtual
+.venv/
+
+# Artefatos gerados — recriar com: python -m rag.build_index
+artifacts/index/embeddings.npy
+artifacts/index/bm25.pkl
+artifacts/rag_lab.db
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Cache HuggingFace
+.cache/
+
+# Logs de build
+artifacts/build-index.stderr.log
+artifacts/build-index.stdout.log

@@ -1,0 +1,50 @@
+[
+  {
+    "document_id": "anac_rab",
+    "title": "Registro Aeronáutico Brasileiro",
+    "document_type": "ficha",
+    "source_program": "ANAC - Aeronaves",
+    "sensitivity": "publico",
+    "itar_controlled": false,
+    "ear_controlled": false,
+    "pnemem_controlled": false,
+    "ingestion_status": "approved",
+    "access_scopes": ["publico"],
+    "source_path": "datasets/aviation/anac/processed/aeronaves/aeronaves.jsonl",
+    "chunk_strategy": "registro",
+    "approved_by": "laboratorio",
+    "classification_reason": "Fonte de dados abertos da ANAC."
+  },
+  {
+    "document_id": "anac_aerodromos",
+    "title": "Lista de Aeródromos de Uso Públicos",
+    "document_type": "ficha",
+    "source_program": "ANAC - Aeródromos",
+    "sensitivity": "publico",
+    "itar_controlled": false,
+    "ear_controlled": false,
+    "pnemem_controlled": false,
+    "ingestion_status": "approved",
+    "access_scopes": ["publico"],
+    "source_path": "datasets/aviation/anac/processed/aerodromos/aerodromos.jsonl",
+    "chunk_strategy": "registro",
+    "approved_by": "laboratorio",
+    "classification_reason": "Fonte de dados abertos da ANAC."
+  },
+  {
+    "document_id": "anac_ocorrencias",
+    "title": "Ocorrências Aeronáuticas",
+    "document_type": "ficha",
+    "source_program": "ANAC - Segurança Operacional",
+    "sensitivity": "publico",
+    "itar_controlled": false,
+    "ear_controlled": false,
+    "pnemem_controlled": false,
+    "ingestion_status": "approved",
+    "access_scopes": ["publico"],
+    "source_path": "datasets/aviation/anac/processed/seguranca_operacional/ocorrencias.jsonl",
+    "chunk_strategy": "registro",
+    "approved_by": "laboratorio",
+    "classification_reason": "Fonte de dados abertos da ANAC."
+  }
+]

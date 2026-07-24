@@ -1,0 +1,26 @@
+[
+  {"id":"Q01","question":"Qual é o modelo da aeronave PPACL?","expected_chunk_ids":["aeronave_PPACL"],"expected_terms":["P35","BEECH AIRCRAFT"],"answerable":true},
+  {"id":"Q02","question":"Quem fabricou a aeronave PPAJS e qual é seu modelo?","expected_chunk_ids":["aeronave_PPAJS"],"expected_terms":["CESSNA AIRCRAFT","172S"],"answerable":true},
+  {"id":"Q03","question":"Qual é o ano de fabricação da aeronave PPDFN?","expected_chunk_ids":["aeronave_PPDFN"],"expected_terms":["1946"],"answerable":true},
+  {"id":"Q04","question":"Qual aeronave de matrícula PPDDW tem modelo 108-1?","expected_chunk_ids":["aeronave_PPDDW"],"expected_terms":["PPDDW","108-1"],"answerable":true},
+  {"id":"Q05","question":"Qual é a categoria de homologação da aeronave PPDIN?","expected_chunk_ids":["aeronave_PPDIN"],"expected_terms":["NORMAL/UTILIDADE"],"answerable":true},
+
+  {"id":"Q06","question":"Qual é o código OACI do aeródromo Plácido de Castro?","expected_chunk_ids":["aerodromo_0"],"expected_terms":["SBRB"],"answerable":true},
+  {"id":"Q07","question":"Em qual município fica o aeródromo de código SWPI?","expected_chunk_ids":["aerodromo_1"],"expected_terms":["PARINTINS"],"answerable":true},
+  {"id":"Q08","question":"Qual aeródromo de Macapá possui o código SBMQ?","expected_chunk_ids":["aerodromo_2"],"expected_terms":["Alberto Alcolumbre"],"answerable":true},
+  {"id":"Q09","question":"O aeródromo Glauber de Andrade Rocha permite operação IFR?","expected_chunk_ids":["aerodromo_3"],"expected_terms":["IFR Não Precisão"],"answerable":true},
+  {"id":"Q10","question":"Quais operações noturnas são permitidas no aeródromo SBLE?","expected_chunk_ids":["aerodromo_4"],"expected_terms":["operação noturna: VFR"],"answerable":true},
+
+  {"id":"Q11","question":"O que aconteceu na ocorrência número 25626?","expected_chunk_ids":["ocorrencia_25626"],"expected_terms":["FALHA OU MAU FUNCIONAMENTO DO MOTOR","CORUMBÁ"],"answerable":true},
+  {"id":"Q12","question":"Qual foi o problema com a aeronave PRREN em Santana do Livramento?","expected_chunk_ids":["ocorrencia_26304"],"expected_terms":["COMBUSTÍVEL","PRREN"],"answerable":true},
+  {"id":"Q13","question":"Em qual fase de operação ocorreu o acidente da aeronave PRESK?","expected_chunk_ids":["ocorrencia_25763"],"expected_terms":["Cruzeiro"],"answerable":true},
+  {"id":"Q14","question":"Qual foi a fase da operação da ocorrência com a aeronave PTOQB?","expected_chunk_ids":["ocorrencia_26123"],"expected_terms":["Pouso"],"answerable":true},
+  {"id":"Q15","question":"Qual matrícula aparece na ocorrência 5390?","expected_chunk_ids":["ocorrencia_5390"],"expected_terms":["N32TJ"],"answerable":true},
+
+  {"id":"Q16","question":"Qual aeroporto público atende Rio Branco e opera IFR categoria I durante o dia?","expected_chunk_ids":["aerodromo_0"],"expected_terms":["Plácido de Castro","IFR - CAT I"],"answerable":true},
+  {"id":"Q17","question":"Onde fica o aeródromo público identificado pelo código CIAD AM0006?","expected_chunk_ids":["aerodromo_1"],"expected_terms":["PARINTINS","Amazonas"],"answerable":true},
+  {"id":"Q18","question":"Em qual acidente houve perda de potência e pouso de emergência perto de Corumbá?","expected_chunk_ids":["ocorrencia_25626"],"expected_terms":["perda de potência","pouso de emergência"],"answerable":true},
+
+  {"id":"Q19","question":"Qual é a cor favorita do piloto da aeronave PPACL?","expected_chunk_ids":[],"expected_terms":[],"answerable":false},
+  {"id":"Q20","question":"Qual foi a temperatura do motor da aeronave N32TJ durante o voo?","expected_chunk_ids":[],"expected_terms":[],"answerable":false}
+]

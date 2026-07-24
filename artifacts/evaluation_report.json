@@ -1,0 +1,380 @@
+{
+  "total_questions": 20,
+  "confidence_level": "95%",
+  "ci_method": "Wilson",
+  "small_sample_warning": "AVISO: conjunto de avaliação pequeno (n < 50). Com 20 perguntas o intervalo de confiança real pode ser muito amplo — os números acima NÃO devem ser usados para prometer qualidade à Embraer. Para um baseline formal é necessário um conjunto de centenas de perguntas.",
+  "metrics": {
+    "retrieval_at_5": {
+      "percent": 77.78,
+      "ci_low": 54.79,
+      "ci_high": 91.0
+    },
+    "answer_accuracy": {
+      "percent": 30.0,
+      "ci_low": 14.55,
+      "ci_high": 51.9
+    },
+    "citation_accuracy": {
+      "percent": 30.0,
+      "ci_low": 14.55,
+      "ci_high": 51.9
+    },
+    "unknown_handling": {
+      "percent": 100.0,
+      "ci_low": 34.24,
+      "ci_high": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "question": "Qual é o modelo da aeronave PPACL?",
+      "retrieved_ids": [
+        "aeronave_PPACL",
+        "aeronave_PPCRZ",
+        "ocorrencia_5602",
+        "aeronave_PPAFD",
+        "ocorrencia_4417"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q02",
+      "question": "Quem fabricou a aeronave PPAJS e qual é seu modelo?",
+      "retrieved_ids": [
+        "ocorrencia_6985",
+        "aeronave_PPCRZ",
+        "aeronave_PPAJS",
+        "aeronave_PPPKZ",
+        "ocorrencia_4732"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q03",
+      "question": "Qual é o ano de fabricação da aeronave PPDFN?",
+      "retrieved_ids": [
+        "aeronave_PPDFN",
+        "ocorrencia_5602",
+        "aeronave_PPGYW",
+        "ocorrencia_4417",
+        "aeronave_PPEXP"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "unknown_ok": true,
+      "answer": "Aeronave de marcas PPDFN, modelo 140, fabricante CESSNA AIRCRAFT, ano de fabricação 1946, categoria de homologação NORMAL, regulamento operacional RBAC 91, tipo de operação PRIVADO, situação do registro MATRICULA CANCELADA.",
+      "citations": [
+        "Registro Aeronáutico Brasileiro [aeronave_PPDFN]"
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "Qual aeronave de matrícula PPDDW tem modelo 108-1?",
+      "retrieved_ids": [
+        "aeronave_PPDDW",
+        "aeronave_PPCPH",
+        "aeronave_PPDDU",
+        "aeronave_PPKEY",
+        "aeronave_PPDAO"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "unknown_ok": true,
+      "answer": "Aeronave de marcas PPDDW, modelo 108-1, fabricante UNIVAIR AIRCRAFT, categoria de homologação NORMAL, regulamento operacional RBAC 91, tipo de operação PRIVADO, situação do registro MATRICULA CANCELADA.",
+      "citations": [
+        "Registro Aeronáutico Brasileiro [aeronave_PPDDW]"
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "Qual é a categoria de homologação da aeronave PPDIN?",
+      "retrieved_ids": [
+        "aeronave_PPDIN",
+        "aeronave_PPEUG",
+        "ocorrencia_4417",
+        "aeronave_PPEUP",
+        "ocorrencia_5602"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q06",
+      "question": "Qual é o código OACI do aeródromo Plácido de Castro?",
+      "retrieved_ids": [
+        "aerodromo_137",
+        "aerodromo_448",
+        "aerodromo_92",
+        "aerodromo_0",
+        "aerodromo_143"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Aeródromo Presidente Castro Pinto, localizado em BAYEUX/Paraíba, código OACI SBJP, código CIAD PB0001, situação: Cadastrado.",
+      "citations": [
+        "Lista de Aeródromos de Uso Públicos [aerodromo_137]"
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "Em qual município fica o aeródromo de código SWPI?",
+      "retrieved_ids": [
+        "aerodromo_1",
+        "aerodromo_192",
+        "aerodromo_163",
+        "aerodromo_198",
+        "aerodromo_398"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q08",
+      "question": "Qual aeródromo de Macapá possui o código SBMQ?",
+      "retrieved_ids": [
+        "aerodromo_2",
+        "ocorrencia_11208",
+        "aerodromo_159",
+        "ocorrencia_6849",
+        "aerodromo_27"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "unknown_ok": true,
+      "answer": "Aeródromo Alberto Alcolumbre, localizado em MACAPÁ/Amapá, código OACI SBMQ, código CIAD AP0001, operação diurna: VFR / IFR Não Precisão, operação noturna: VFR / IFR Não Precisão, situação: Cadastrado.",
+      "citations": [
+        "Lista de Aeródromos de Uso Públicos [aerodromo_2]"
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "O aeródromo Glauber de Andrade Rocha permite operação IFR?",
+      "retrieved_ids": [
+        "aerodromo_3",
+        "aerodromo_201",
+        "ocorrencia_44497",
+        "aerodromo_112",
+        "aerodromo_16"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "unknown_ok": true,
+      "answer": "Aeródromo Glauber de Andrade Rocha, localizado em VITÓRIA DA CONQUISTA/Bahia, código OACI SBVC, código CIAD BA0005, operação diurna: VFR / IFR Não Precisão, operação noturna: VFR / IFR Não Precisão, situação: Cadastrado.",
+      "citations": [
+        "Lista de Aeródromos de Uso Públicos [aerodromo_3]"
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "Quais operações noturnas são permitidas no aeródromo SBLE?",
+      "retrieved_ids": [
+        "ocorrencia_5162",
+        "aerodromo_425",
+        "aerodromo_4",
+        "aerodromo_486",
+        "ocorrencia_6060"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q11",
+      "question": "O que aconteceu na ocorrência número 25626?",
+      "retrieved_ids": [
+        "ocorrencia_4300",
+        "ocorrencia_4614",
+        "ocorrencia_2160",
+        "ocorrencia_5416#2",
+        "ocorrencia_3712"
+      ],
+      "retrieval_ok": false,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q12",
+      "question": "Qual foi o problema com a aeronave PRREN em Santana do Livramento?",
+      "retrieved_ids": [
+        "ocorrencia_26304",
+        "ocorrencia_5011",
+        "ocorrencia_26443",
+        "ocorrencia_11361",
+        "ocorrencia_7284"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q13",
+      "question": "Em qual fase de operação ocorreu o acidente da aeronave PRESK?",
+      "retrieved_ids": [
+        "ocorrencia_5204",
+        "ocorrencia_6625",
+        "ocorrencia_5169",
+        "ocorrencia_3735",
+        "ocorrencia_6424"
+      ],
+      "retrieval_ok": false,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q14",
+      "question": "Qual foi a fase da operação da ocorrência com a aeronave PTOQB?",
+      "retrieved_ids": [
+        "ocorrencia_206",
+        "ocorrencia_5179",
+        "ocorrencia_26067",
+        "ocorrencia_5277",
+        "ocorrencia_6415"
+      ],
+      "retrieval_ok": false,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q15",
+      "question": "Qual matrícula aparece na ocorrência 5390?",
+      "retrieved_ids": [
+        "ocorrencia_31950",
+        "ocorrencia_5288",
+        "ocorrencia_5602",
+        "aeronave_PPCGA",
+        "ocorrencia_206"
+      ],
+      "retrieval_ok": false,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q16",
+      "question": "Qual aeroporto público atende Rio Branco e opera IFR categoria I durante o dia?",
+      "retrieved_ids": [
+        "aerodromo_0",
+        "aerodromo_46",
+        "ocorrencia_31790",
+        "aerodromo_121",
+        "ocorrencia_1470"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q17",
+      "question": "Onde fica o aeródromo público identificado pelo código CIAD AM0006?",
+      "retrieved_ids": [
+        "aerodromo_1",
+        "aerodromo_423",
+        "aerodromo_163",
+        "aerodromo_143",
+        "aerodromo_398"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q18",
+      "question": "Em qual acidente houve perda de potência e pouso de emergência perto de Corumbá?",
+      "retrieved_ids": [
+        "ocorrencia_25626",
+        "ocorrencia_206",
+        "ocorrencia_40349",
+        "ocorrencia_7028",
+        "ocorrencia_5434"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": false,
+      "citation_ok": false,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q19",
+      "question": "Qual é a cor favorita do piloto da aeronave PPACL?",
+      "retrieved_ids": [
+        "ocorrencia_277",
+        "aeronave_PPCRZ",
+        "ocorrencia_4682#2",
+        "aeronave_PUHPB",
+        "ocorrencia_4682"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    },
+    {
+      "id": "Q20",
+      "question": "Qual foi a temperatura do motor da aeronave N32TJ durante o voo?",
+      "retrieved_ids": [
+        "ocorrencia_4417",
+        "ocorrencia_3937",
+        "ocorrencia_5434",
+        "ocorrencia_4430",
+        "ocorrencia_7001"
+      ],
+      "retrieval_ok": true,
+      "answer_ok": true,
+      "citation_ok": true,
+      "unknown_ok": true,
+      "answer": "Não encontrei evidência suficiente nas fontes autorizadas.",
+      "citations": []
+    }
+  ]
+}
